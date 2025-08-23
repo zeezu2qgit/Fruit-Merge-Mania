@@ -23,7 +23,7 @@ jobs:
           distribution: 'temurin'
 
       - name: Grant execute permission for gradlew
-        run: chmod +x Fruit-Merge-Mania/gradlew
+        run: chmod +x Fruit-Merge-Mania
 
       - name: Build with Gradle
         run: cd Fruit-Merge-Mania && ./gradlew assembleDebug
