@@ -26,7 +26,7 @@ jobs:
         run: chmod +x Fruit-Merge-Mania
 
       - name: Build with Gradle
-        run: cd Fruit-Merge-Mania && ./gradlew assembleDebug
+        run: cd Fruit-Merge-Mania & ./gradlew assembleDebug
 
       - name: Upload APK
         uses: actions/upload-artifact@v4
